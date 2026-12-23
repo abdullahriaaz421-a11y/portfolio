@@ -127,6 +127,12 @@
                     <h2>Contact</h2>
                 </a>
             </li>
+            <li class="icon-box">
+                <i class="fa fa-comments"></i>
+                <a href="blog.html">
+                    <h2>Blog</h2>
+                </a>
+            </li>
         </ul>
         <!-- Fixed Navigation Ends -->
         <!-- Mobile Menu Starts -->
@@ -142,6 +148,7 @@
                     <li class="active"><a href="projects.html"><i
                                 class="fa fa-folder-open"></i><span>Projects</span></a></li>
                     <li><a href="contact.html"><i class="fa fa-envelope-open"></i><span>Contact</span></a></li>
+                    <li><a href="blog.html"><i class="fa fa-comments"></i><span>Blog</span></a></li>
                 </ul>
             </div>
         </nav>
@@ -157,84 +164,62 @@
     <!-- Main Content Starts -->
     <section class="main-content text-center revealator-slideup revealator-once revealator-delay1">
         <div id="grid-gallery" class="container grid-gallery">
-            <!-- Project Filters Starts -->
-            <div class="filter-bar revealator-slideup revealator-once revealator-delay1">
-                <a href="#" class="filter-link active" data-filter="all">All Projects</a>
-                <a href="#" class="filter-link" data-filter="php">PHP</a>
-                <a href="#" class="filter-link" data-filter="laravel">Laravel</a>
-                <a href="#" class="filter-link" data-filter="e-commerce">E-Commerce</a>
-                <a href="#" class="filter-link" data-filter="business">Business Applications</a>
-            </div>
-            <!-- Project Filters Ends -->
             <!-- Portfolio Grid Starts -->
             <section class="grid-wrap">
                 <ul class="row grid">
-                    <!-- Masonry Sizer -->
-                    <li class="grid-sizer"></li>
-                    <!-- Project 1: Complete E-Commerce Store -->
-                    <li data-project="ecommerce" data-tags="php laravel e-commerce">
+                    <!-- Project Starts -->
+                    <li>
                         <figure>
                             <img src="assets/images/projects/ecommerce-store.png"
                                 alt="Complete E-Commerce Store - storefront screenshot" />
-                            <div>
-                                <span>Complete E-Commerce Store</span>
-                                <div class="tech-badges">
-                                    <span>PHP</span><span>Laravel</span><span>MySQL</span><span>Bootstrap 5</span>
-                                </div>
-                            </div>
+                            <div><span>Complete E-Commerce Store</span></div>
                         </figure>
                     </li>
-                    <!-- Project 2: Point of Sale (POS) System -->
-                    <li data-project="pos" data-tags="php laravel">
+                    <!-- Project Ends -->
+                    <!-- Project Starts -->
+                    <li>
                         <figure>
                             <img src="assets/images/projects/pos-system.png"
                                 alt="Point of Sale POS System - dashboard screenshot" />
-                            <div>
-                                <span>Point of Sale (POS) System</span>
-                                <div class="tech-badges">
-                                    <span>PHP</span><span>Laravel</span><span>MySQL</span><span>jQuery</span>
-                                </div>
-                            </div>
+                            <div><span>Point of Sale (POS) System</span></div>
                         </figure>
                     </li>
-                    <!-- Project 3: Business Web Applications -->
-                    <li data-project="business" data-tags="php laravel business">
+                    <!-- Project Ends -->
+                    <!-- Project Starts -->
+                    <li>
                         <figure>
                             <img src="assets/images/projects/business-apps.png"
                                 alt="Business Web Applications - order and billing screen screenshot" />
-                            <div>
-                                <span>Business Web Applications</span>
-                                <div class="tech-badges">
-                                    <span>PHP</span><span>Laravel</span><span>MySQL</span><span>Bootstrap 5</span>
-                                </div>
-                            </div>
+                            <div><span>Business Web Applications</span></div>
                         </figure>
                     </li>
+                    <!-- Project Ends -->
                 </ul>
             </section>
             <!-- Portfolio Grid Ends -->
             <!-- Portfolio Details Starts -->
             <section class="slideshow">
                 <ul>
-                    <!-- Project Detail 1: Complete E-Commerce Store -->
-                    <li data-project="ecommerce">
+                    <!-- Project Detail Starts -->
+                    <li>
                         <figure>
                             <!-- Project Details Starts -->
                             <figcaption>
                                 <h3>Complete E-Commerce Store</h3>
                                 <div class="row open-sans-font">
-                                    <div class="col-12 mb-2">
-                                        <i class="fa fa-file-text-o pr-2"></i><span
-                                            class="ft-wt-600 uppercase">E-Commerce Platform</span>
+                                    <div class="col-12 col-sm-6 mb-2">
+                                        <i class="fa fa-file-text-o pr-2"></i><span class="project-label">Project
+                                        </span>: <span class="ft-wt-600 uppercase">E-Commerce Platform</span>
                                     </div>
-                                    <div class="col-12 mb-2 project-description">
+                                    <div class="col-12 col-sm-12 mb-2">
+                                        <i class="fa fa-code pr-2"></i><span class="project-label">Languages
+                                        </span>: <span class="ft-wt-600 uppercase">PHP, Laravel, MySQL,
+                                            Bootstrap 5</span>
+                                    </div>
+                                    <div class="col-12 mb-2">
                                         A complete e-commerce store with product management, shopping cart, secure
                                         checkout and PayPal &amp; Stripe payment gateway integration, built with a
                                         responsive Bootstrap layout and a MySQL database.
-                                    </div>
-                                    <div class="col-12 mb-2">
-                                        <i class="fa fa-code pr-2"></i><span class="ft-wt-600 uppercase">Tech:
-                                        </span> <span class="tech-badges"><span>PHP</span><span>Laravel</span><span>MySQL</span><span>Bootstrap 5</span></span>
                                     </div>
                                 </div>
                             </figcaption>
@@ -247,24 +232,27 @@
                             <!-- Main Project Content Ends -->
                         </figure>
                     </li>
-                    <!-- Project Detail 2: Point of Sale (POS) System -->
-                    <li data-project="pos">
+                    <!-- Project Detail Ends -->
+                    <!-- Project Detail Starts -->
+                    <li>
                         <figure>
                             <!-- Project Details Starts -->
                             <figcaption>
                                 <h3>Point of Sale (POS) System</h3>
                                 <div class="row open-sans-font">
-                                    <div class="col-12 mb-2">
-                                        <i class="fa fa-file-text-o pr-2"></i><span
-                                            class="ft-wt-600 uppercase">Business Management Software</span>
+                                    <div class="col-12 col-sm-6 mb-2">
+                                        <i class="fa fa-file-text-o pr-2"></i><span class="project-label">Project
+                                        </span>: <span class="ft-wt-600 uppercase">Business Management
+                                            Software</span>
                                     </div>
-                                    <div class="col-12 mb-2 project-description">
+                                    <div class="col-12 col-sm-12 mb-2">
+                                        <i class="fa fa-code pr-2"></i><span class="project-label">Languages
+                                        </span>: <span class="ft-wt-600 uppercase">PHP, Laravel, MySQL,
+                                            jQuery</span>
+                                    </div>
+                                    <div class="col-12 mb-2">
                                         A point of sale system for managing products, categories, orders, sales
                                         records and simple reporting with a clean, responsive interface.
-                                    </div>
-                                    <div class="col-12 mb-2">
-                                        <i class="fa fa-code pr-2"></i><span class="ft-wt-600 uppercase">Tech:
-                                        </span> <span class="tech-badges"><span>PHP</span><span>Laravel</span><span>MySQL</span><span>jQuery</span></span>
                                     </div>
                                 </div>
                             </figcaption>
@@ -275,25 +263,28 @@
                             <!-- Main Project Content Ends -->
                         </figure>
                     </li>
-                    <!-- Project Detail 3: Business Web Applications -->
-                    <li data-project="business">
+                    <!-- Project Detail Ends -->
+                    <!-- Project Detail Starts -->
+                    <li>
                         <figure>
                             <!-- Project Details Starts -->
                             <figcaption>
                                 <h3>Business Web Applications</h3>
                                 <div class="row open-sans-font">
-                                    <div class="col-12 mb-2">
-                                        <i class="fa fa-file-text-o pr-2"></i><span
-                                            class="ft-wt-600 uppercase">Web Application Development</span>
+                                    <div class="col-12 col-sm-6 mb-2">
+                                        <i class="fa fa-file-text-o pr-2"></i><span class="project-label">Project
+                                        </span>: <span class="ft-wt-600 uppercase">Web Application
+                                            Development</span>
                                     </div>
-                                    <div class="col-12 mb-2 project-description">
-                                        Dynamic, responsive and database-driven business web applications built with
-                                        PHP and Laravel to support everyday operational needs, with a focus on clean
-                                        code and a professional user experience.
+                                    <div class="col-12 col-sm-12 mb-2">
+                                        <i class="fa fa-code pr-2"></i><span class="project-label">Languages
+                                        </span>: <span class="ft-wt-600 uppercase">PHP, Laravel, MySQL,
+                                            Bootstrap 5</span>
                                     </div>
                                     <div class="col-12 mb-2">
-                                        <i class="fa fa-code pr-2"></i><span class="ft-wt-600 uppercase">Tech:
-                                        </span> <span class="tech-badges"><span>PHP</span><span>Laravel</span><span>MySQL</span><span>Bootstrap 5</span></span>
+                                        Dynamic, responsive and database-driven business web applications built
+                                        with PHP and Laravel to support everyday operational needs, with a focus on
+                                        clean code and a professional user experience.
                                     </div>
                                 </div>
                             </figcaption>
@@ -304,43 +295,20 @@
                             <!-- Main Project Content Ends -->
                         </figure>
                     </li>
+                    <!-- Project Detail Ends -->
                 </ul>
                 <!-- Portfolio Navigation Starts -->
                 <nav>
                     <span class="icon nav-prev"><img src="img/projects/navigation/left-arrow.png" alt="previous"></span>
                     <span class="icon nav-next"><img src="img/projects/navigation/right-arrow.png" alt="next"></span>
-                    <span class="nav-close"><img src="img/projects/navigation/close-button.png" alt="close"> </span>
+                    <span class="nav-close"><img src="img/projects/navigation/close-button.png" alt="close">
+                    </span>
                 </nav>
                 <!-- Portfolio Navigation Ends -->
             </section>
         </div>
     </section>
     <!-- Main Content Ends -->
-
-    <!-- Footer Starts -->
-    <footer class="site-footer">
-        <div class="footer-top">
-            <div class="footer-brand">
-                <span class="footer-name">Abdullah Riaz</span>
-                <span class="footer-role">PHP &amp; Laravel Developer</span>
-            </div>
-            <nav class="footer-nav">
-                <a href="index.html">Home</a>
-                <a href="about.html">About</a>
-                <a href="projects.html">Projects</a>
-                <a href="contact.html">Contact</a>
-            </nav>
-            <div class="footer-social">
-                <a href="https://www.linkedin.com/in/abdullah-riaz-368643457" target="_blank"
-                    rel="noopener" aria-label="LinkedIn"><i class="fa fa-linkedin"></i></a>
-                <a href="contact.html" aria-label="Contact"><i class="fa fa-envelope"></i></a>
-            </div>
-        </div>
-        <div class="footer-bottom">
-            <span class="footer-copy">© 2026 Abdullah Riaz. All rights reserved.</span>
-        </div>
-    </footer>
-    <!-- Footer Ends -->
 
     <!-- Template JS Files -->
     <script src="js/jquery-3.5.0.min.js"></script>

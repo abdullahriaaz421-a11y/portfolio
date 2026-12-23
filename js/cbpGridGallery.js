@@ -69,13 +69,6 @@
 		this.gridItems = [].slice.call( this.grid.querySelectorAll( 'li:not(.grid-sizer)' ) );
 		// items total
 		this.itemsCount = this.gridItems.length;
-		// map of project key -> tags (used for filter matching)
-		this.projectTags = {};
-		this.gridItems.forEach( function( li ) {
-			this.projectTags[ li.getAttribute( 'data-project' ) ] = li.getAttribute( 'data-tags' ) || '';
-		}, this );
-		this.visibleFilter = 'all';
-		this.masonry = null;
 		// slideshow grid
 		this.slideshow = this.el.querySelector( 'section.slideshow > ul' );
 		// slideshow grid items
@@ -95,57 +88,11 @@
 	CBPGridGallery.prototype._initMasonry = function() {
 		var grid = this.grid;
 		imagesLoaded( grid, function() {
-			this.masonry = new Masonry( grid, {
+			new Masonry( grid, {
 				itemSelector: 'li',
 				columnWidth: grid.querySelector( '.grid-sizer' )
 			});
-		}, this );
-	};
-
-	// Show/hide grid + slideshow item pairs for a given filter.
-	// 'all' shows everything; otherwise an item is shown when its tags
-	// contain the filter key. Keeping grid and slideshow items in sync
-	// preserves index alignment for slideshow navigation.
-	CBPGridGallery.prototype.setFilter = function( filter ) {
-		var self = this;
-		this.visibleFilter = filter;
-
-		this.visibleIndexList = [];
-		this.gridItems.forEach( function( li, idx ) {
-			var key = li.getAttribute( 'data-project' );
-			var show = filter === 'all' ||
-				( self.projectTags[ key ] || '' ).split( ' ' ).indexOf( filter ) !== -1;
-			var slItem = self.slideshowItems[ idx ];
-			if( show ) {
-				classie.removeClass( li, 'is-hidden' );
-				classie.removeClass( slItem, 'is-hidden' );
-				self.visibleIndexList.push( idx );
-			} else {
-				classie.addClass( li, 'is-hidden' );
-				classie.addClass( slItem, 'is-hidden' );
-			}
-		} );
-
-		if( this.masonry ) {
-			var toHide = [].slice.call( this.grid.querySelectorAll( 'li.is-hidden:not(.grid-sizer)' ) );
-			var toShow = [].slice.call( this.grid.querySelectorAll( 'li:not(.is-hidden):not(.grid-sizer)' ) );
-			this.masonry.reveal( toShow );
-			this.masonry.hide( toHide );
-			this.masonry.layout();
-		}
-	};
-
-	// visible-neighbor helpers
-	CBPGridGallery.prototype._visiblePos = function() {
-		var list = this.visibleIndexList || this._allIndices();
-		var i = list.indexOf( this.current );
-		return { list: list, pos: i };
-	};
-
-	CBPGridGallery.prototype._allIndices = function() {
-		var a = [], i;
-		for( i = 0; i < this.itemsCount; i++ ) a.push( i );
-		return a;
+		});
 	};
 
 	CBPGridGallery.prototype._initEvents = function() {
@@ -227,31 +174,25 @@
 
 	CBPGridGallery.prototype._navigate = function( dir ) {
 		if( this.isAnimating ) return;
-		
-		var vis = this._visiblePos(),
-			list = vis.list, pos = vis.pos;
-		
-		// close if the current item is filtered out, or we are at a visible edge
-		if( pos === -1 || ( dir === 'next' && pos === list.length - 1 ) || ( dir === 'prev' && pos === 0 ) ) {
+		if( dir === 'next' && this.current === this.itemsCount - 1 ||  dir === 'prev' && this.current === 0  ) {
 			this._closeSlideshow();
 			return;
 		}
-		
+
 		this.isAnimating = true;
 		
 		// reset viewport items
 		this._setViewportItems();
-		
+
 		var self = this,
 			itemWidth = this.currentItem.offsetWidth,
 			// positions for the centered/current item, both the side items and the incoming ones
 			transformLeftStr = support.support3d ? 'translate3d(-' + Number( getViewportW() / 2 + itemWidth / 2 ) + 'px, 0, -150px)' : 'translate(-' + Number( getViewportW() / 2 + itemWidth / 2 ) + 'px)',
 			transformRightStr = support.support3d ? 'translate3d(' + Number( getViewportW() / 2 + itemWidth / 2 ) + 'px, 0, -150px)' : 'translate(' + Number( getViewportW() / 2 + itemWidth / 2 ) + 'px)',
 			transformCenterStr = '', transformOutStr, transformIncomingStr,
-			// incoming item (2 visible items ahead/behind)
-			incomingIdx = dir === 'next' ? ( pos < list.length - 2 ? list[ pos + 2 ] : -1 ) : ( pos > 1 ? list[ pos - 2 ] : -1 ),
-			incomingItem = incomingIdx !== -1 ? this.slideshowItems[ incomingIdx ] : null;
-		
+			// incoming item
+			incomingItem;
+
 		if( dir === 'next' ) {
 			transformOutStr = support.support3d ? 'translate3d( -' + Number( (getViewportW() * 2) / 2 + itemWidth / 2 ) + 'px, 0, -150px )' : 'translate(-' + Number( (getViewportW() * 2) / 2 + itemWidth / 2 ) + 'px)';
 			transformIncomingStr = support.support3d ? 'translate3d( ' + Number( (getViewportW() * 2) / 2 + itemWidth / 2 ) + 'px, 0, -150px )' : 'translate(' + Number( (getViewportW() * 2) / 2 + itemWidth / 2 ) + 'px)';
@@ -260,51 +201,53 @@
 			transformOutStr = support.support3d ? 'translate3d( ' + Number( (getViewportW() * 2) / 2 + itemWidth / 2 ) + 'px, 0, -150px )' : 'translate(' + Number( (getViewportW() * 2) / 2 + itemWidth / 2 ) + 'px)';
 			transformIncomingStr = support.support3d ? 'translate3d( -' + Number( (getViewportW() * 2) / 2 + itemWidth / 2 ) + 'px, 0, -150px )' : 'translate(-' + Number( (getViewportW() * 2) / 2 + itemWidth / 2 ) + 'px)';
 		}
-		
+
 		// remove class animatable from the slideshow grid (if it has already)
 		classie.removeClass( self.slideshow, 'animatable' );
-		
-		if( incomingItem ) {
+
+		if( dir === 'next' && this.current < this.itemsCount - 2 || dir === 'prev' && this.current > 1 ) {
+			// we have an incoming item!
+			incomingItem = this.slideshowItems[ dir === 'next' ? this.current + 2 : this.current - 2 ];
 			setTransform( incomingItem, transformIncomingStr );
 			classie.addClass( incomingItem, 'show' );
 		}
-		
+
 		var slide = function() {
 			// add class animatable to the slideshow grid
 			classie.addClass( self.slideshow, 'animatable' );
-		
+
 			// overlays:
 			classie.removeClass( self.currentItem, 'current' );
 			var nextCurrent = dir === 'next' ? self.nextItem : self.prevItem;
 			classie.addClass( nextCurrent, 'current' );
-		
+
 			setTransform( self.currentItem, dir === 'next' ? transformLeftStr : transformRightStr );
-		
+
 			if( self.nextItem ) {
 				setTransform( self.nextItem, dir === 'next' ? transformCenterStr : transformOutStr );
 			}
-		
+
 			if( self.prevItem ) {
 				setTransform( self.prevItem, dir === 'next' ? transformOutStr : transformCenterStr );
 			}
-		
+
 			if( incomingItem ) {
 				setTransform( incomingItem, dir === 'next' ? transformRightStr : transformLeftStr );
 			}
-		
+
 			var onEndTransitionFn = function( ev ) {
 				if( support.transitions ) {
 					if( ev.propertyName.indexOf( 'transform' ) === -1 ) return false;
 					this.removeEventListener( transEndEventName, onEndTransitionFn );
 				}
-		
+
 				if( self.prevItem && dir === 'next' ) {
 					classie.removeClass( self.prevItem, 'show' );
 				}
 				else if( self.nextItem && dir === 'prev' ) {
 					classie.removeClass( self.nextItem, 'show' );
 				}
-		
+
 				if( dir === 'next' ) {
 					self.prevItem = self.currentItem;
 					self.currentItem = self.nextItem;
@@ -319,11 +262,11 @@
 						self.prevItem = incomingItem;
 					}
 				}
-		
-				self.current = dir === 'next' ? list[ pos + 1 ] : list[ pos - 1 ];
+
+				self.current = dir === 'next' ? self.current + 1 : self.current - 1;
 				self.isAnimating = false;
 			};
-		
+
 			if( support.transitions ) {
 				self.currentItem.addEventListener( transEndEventName, onEndTransitionFn );
 			}
@@ -331,7 +274,7 @@
 				onEndTransitionFn();
 			}
 		};
-		
+
 		setTimeout( slide, 25 );
 	}
 
@@ -376,16 +319,12 @@
 		this.currentItem = null;
 		this.prevItem = null;
 		this.nextItem = null;
-		
-		var vis = this._visiblePos(),
-			list = vis.list, pos = vis.pos;
-		
-		// prev/next come from the visible list so hidden items are never surfaced
-		if( pos > 0 ) {
-			this.prevItem = this.slideshowItems[ list[ pos - 1 ] ];
+
+		if( this.current > 0 ) {
+			this.prevItem = this.slideshowItems[ this.current - 1 ];
 		}
-		if( pos !== -1 && pos < list.length - 1 ) {
-			this.nextItem = this.slideshowItems[ list[ pos + 1 ] ];
+		if( this.current < this.itemsCount - 1 ) {
+			this.nextItem = this.slideshowItems[ this.current + 1 ];
 		}
 		this.currentItem = this.slideshowItems[ this.current ];
 	}

@@ -8,13 +8,10 @@
 
 	function stop_videos() {
 		var video = document.getElementById("video");
-		if (video && video.paused !== true && video.ended !== true) {
+		if (video.paused !== true && video.ended !== true) {
 			video.pause();
 		}
-		var yt = $('.youtube-video')[0];
-		if (yt && yt.contentWindow) {
-			yt.contentWindow.postMessage('{"event":"command","func":"' + 'pauseVideo' + '","args":""}', '*');
-		}
+		$('.youtube-video')[0].contentWindow.postMessage('{"event":"command","func":"' + 'pauseVideo' + '","args":""}', '*');
 	}
 
 	$(document).ready(function() {
@@ -38,18 +35,7 @@
         /* ----------------------------------------------------------- */
 
 		if ($('.grid').length) {
-			window.portfolioGallery = new CBPGridGallery( document.getElementById( 'grid-gallery' ) );
-
-			/* Project filters */
-			$(".filter-link").on("click", function( e ) {
-				e.preventDefault();
-				var $link = $(this);
-				if (window.portfolioGallery) {
-					$(".filter-link").removeClass("active");
-					$link.addClass("active");
-					window.portfolioGallery.setFilter( $link.data("filter") );
-				}
-			});
+			new CBPGridGallery( document.getElementById( 'grid-gallery' ) );
 		}
 
 		/* ----------------------------------------------------------- */
@@ -106,37 +92,35 @@
 		}
 
 		/* ----------------------------------------------------------- */
-		/*  CONTACT FORM — mailto fallback
-        /* This static site has no backend mail service, so submitting
-        /* opens the visitor's email client with the message pre-filled.
-        /* It never claims the message was "sent" on the site's behalf.
+		/*  CONTACT FORM (mailto - static site)
         /* ----------------------------------------------------------- */
 
-		$(".contactform").on("submit", function(e) {
-			e.preventDefault();
-
+		$(".contactform").on("submit", function() {
 			var form = $(this);
-			var to = (form.attr("data-mailto") || "").trim();
-			if (!to) {
-				$(".contactform .output_message").removeClass("success").addClass("error").text("No recipient address is configured for this form.");
-				return;
-			}
+			var fields = form.serializeArray();
+			var name = "", email = "", subject = "", message = "";
 
-			var $msg = $(".contactform").find(".output_message");
-			var subject = encodeURIComponent( form.find("input[name='subject']").val() || "Portfolio contact form");
-			var lines = [
-				"Name: " + (form.find("input[name='name']").val() || "").trim(),
-				"Email: " + (form.find("input[name='email']").val() || "").trim(),
-				"",
-				(form.find("textarea[name='message']").val() || "").trim()
-			];
-			var body = encodeURIComponent( lines.join("\n") );
+			$.each(fields, function() {
+				if (this.name === "name") name = this.value;
+				if (this.name === "email") email = this.value;
+				if (this.name === "subject") subject = this.value;
+				if (this.name === "message") message = this.value;
+			});
 
-			window.location.href = "mailto:" + to + "?subject=" + subject + "&body=" + body;
+			var to = form.attr("data-mailto");
+			var body = "Name: " + encodeURIComponent(name) + "\n" +
+				"Email: " + encodeURIComponent(email) + "\n\n" +
+				encodeURIComponent(message);
+			var href = "mailto:" + (to ? to : "") +
+				"?subject=" + encodeURIComponent(subject) +
+				"&body=" + body +
+				"&in-reply-to=" + encodeURIComponent(email);
+			window.location.href = href;
 
-			$msg.removeClass("error").addClass("success").text(
-				"Your email client should open with the message pre-filled. No message is sent from this website."
-			);
+			$(".output_message").text("Opening your email app...");
+			form[0].reset();
+
+			return false;
 		});
 
 	});
