@@ -1,207 +1,193 @@
 <!DOCTYPE html>
 <html lang="en">
 
-
 <head>
     <meta charset="utf-8">
     <title>Blog | Abdullah Riaz - PHP &amp; Laravel Developer</title>
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Blog posts by Abdullah Riaz on PHP, Laravel, e-commerce development, and building dynamic web applications.">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="canonical" href="https://abdullahriaaz421-a11y.github.io/portfolio/blog.html">
+    <meta name="description"
+        content="Blog posts by Abdullah Riaz on PHP, Laravel, e-commerce development, and building dynamic web applications.">
+    <meta property="og:title" content="Blog | Abdullah Riaz - PHP & Laravel Developer">
+    <meta property="og:description"
+        content="Blog posts by Abdullah Riaz on PHP, Laravel, e-commerce development, and building dynamic web applications.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="assets/images/abdullah-riaz-profile.png">
+    <meta name="twitter:card" content="summary_large_image">
 
-    <!-- Template Google Fonts -->
-    <link href="https://fonts.googleapis.com/css?family=Poppins:400,400i,500,500i,600,600i,700,700i,800,800i,900,900i"
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap"
         rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,400i,600,600i,700" rel="stylesheet">
 
-    <!-- Template CSS Files -->
-    <link href="css/bootstrap.min.css" rel="stylesheet">
-    <link href="css/preloader.min.css" rel="stylesheet">
-    <link href="css/circle.css" rel="stylesheet">
-    <link href="css/font-awesome.min.css" rel="stylesheet">
-    <link href="css/fm.revealator.jquery.min.css" rel="stylesheet">
-    <link href="css/style.css" rel="stylesheet">
-
-    <!-- CSS Skin File -->
-    <link href="css/skins/blue.css" rel="stylesheet">
-
-    <!-- Live Style Switcher - demo only -->
-    <link rel="alternate stylesheet" type="text/css" title="blue" href="css/skins/blue.css" />
-    <link rel="alternate stylesheet" type="text/css" title="green" href="css/skins/green.css" />
-    <link rel="alternate stylesheet" type="text/css" title="yellow" href="css/skins/yellow.css" />
-    <link rel="alternate stylesheet" type="text/css" title="blueviolet" href="css/skins/blueviolet.css" />
-    <link rel="alternate stylesheet" type="text/css" title="goldenrod" href="css/skins/goldenrod.css" />
-    <link rel="alternate stylesheet" type="text/css" title="magenta" href="css/skins/magenta.css" />
-    <link rel="alternate stylesheet" type="text/css" title="orange" href="css/skins/orange.css" />
-    <link rel="alternate stylesheet" type="text/css" title="purple" href="css/skins/purple.css" />
-    <link rel="alternate stylesheet" type="text/css" title="red" href="css/skins/red.css" />
-    <link rel="alternate stylesheet" type="text/css" title="yellowgreen" href="css/skins/yellowgreen.css" />
-    <link rel="stylesheet" type="text/css" href="css/styleswitcher.css" />
-
-    <!-- Modernizr JS File -->
-    <script src="js/modernizr.custom.js"></script>
+    <!-- Styles -->
+    <link href="css/portfolio.css" rel="stylesheet">
+    <link href="css/portfolio-pages.css" rel="stylesheet">
 </head>
 
-<body class="blog">
-    <!-- Header Starts -->
-    <header class="header" id="navbar-collapse-toggle">
-        <!-- Fixed Navigation Starts -->
-        <ul class="icon-menu d-none d-lg-block revealator-slideup revealator-once revealator-delay1">
-            <li class="icon-box">
-                <i class="fa fa-home"></i>
-                <a href="index.html">
-                    <h2>Home</h2>
-                </a>
-            </li>
-            <li class="icon-box">
-                <i class="fa fa-user"></i>
-                <a href="about.html">
-                    <h2>About</h2>
-                </a>
-            </li>
-            <li class="icon-box">
-                <i class="fa fa-briefcase"></i>
-                <a href="projects.html">
-                    <h2>Projects</h2>
-                </a>
-            </li>
-            <li class="icon-box">
-                <i class="fa fa-envelope-open"></i>
-                <a href="contact.html">
-                    <h2>Contact</h2>
-                </a>
-            </li>
-            <li class="icon-box active">
-                <i class="fa fa-comments"></i>
-                <a href="blog.html">
-                    <h2>Blog</h2>
-                </a>
-            </li>
-        </ul>
-        <!-- Fixed Navigation Ends -->
-        <!-- Mobile Menu Starts -->
-        <nav role="navigation" class="d-block d-lg-none">
-            <div id="menuToggle">
-                <input type="checkbox" />
-                <span></span>
-                <span></span>
-                <span></span>
-                <ul class="list-unstyled" id="menu">
-                    <li><a href="index.html"><i class="fa fa-home"></i><span>Home</span></a></li>
-                    <li><a href="about.html"><i class="fa fa-user"></i><span>About</span></a></li>
-                    <li><a href="projects.html"><i
-                                class="fa fa-folder-open"></i><span>Projects</span></a></li>
-                    <li><a href="contact.html"><i class="fa fa-envelope-open"></i><span>Contact</span></a></li>
-                    <li class="active"><a href="blog.html"><i class="fa fa-comments"></i><span>Blog</span></a></li>
-                </ul>
-            </div>
-        </nav>
-        <!-- Mobile Menu Ends -->
-    </header>
-    <!-- Header Ends -->
-    <!-- Page Title Starts -->
-    <section class="title-section text-left text-sm-center revealator-slideup revealator-once revealator-delay1">
-        <h1>my <span>blog</span></h1>
-        <span class="title-bg">posts</span>
-    </section>
-    <!-- Page Title Ends -->
-    <!-- Main Content Starts -->
-    <section class="main-content revealator-slideup revealator-once revealator-delay1">
-        <div class="container">
-            <!-- Articles Starts -->
-            <div class="row">
-                <!-- Article Starts -->
-                <div class="col-12 col-md-6 col-lg-6 col-xl-4 mb-30">
-                    <article class="post-container">
-                        <div class="post-thumb">
-                            <a href="blog-post.html" class="d-block position-relative overflow-hidden">
-                                <img src="img/blog/blog-post-1.jpg" class="img-fluid" alt="Blog Post">
-                            </a>
-                        </div>
-                        <div class="post-content">
-                            <div class="entry-header">
-                                <h3><a href="blog-post.html">Building a Reusable Laravel API Package</a></h3>
-                            </div>
-                            <div class="entry-content open-sans-font">
-                                <p>How to structure a clean, testable Laravel service so you can build an API that
-                                    stays easy to maintain...
-                                </p>
-                            </div>
-                        </div>
-                    </article>
-                </div>
-                <!-- Article Ends -->
-                <!-- Article Starts -->
-                <div class="col-12 col-md-6 col-lg-6 col-xl-4 mb-30">
-                    <article class="post-container">
-                        <div class="post-thumb">
-                            <a href="blog-post.html" class="d-block position-relative overflow-hidden">
-                                <img src="img/blog/blog-post-1.jpg" class="img-fluid" alt="Blog Post">
-                            </a>
-                        </div>
-                        <div class="post-content">
-                            <div class="entry-header">
-                                <h3><a href="blog-post.html">Integrating Stripe &amp; PayPal Into Your Checkout</a></h3>
-                            </div>
-                            <div class="entry-content open-sans-font">
-                                <p>A practical look at wiring up payment gateways in a Laravel store, from webhook
-                                    handling to order confirmation...
-                                </p>
-                            </div>
-                        </div>
-                    </article>
-                </div>
-                <!-- Article Ends -->
-                <!-- Article Starts -->
-                <div class="col-12 col-md-6 col-lg-6 col-xl-4 mb-30">
-                    <article class="post-container">
-                        <div class="post-thumb">
-                            <a href="blog-post.html" class="d-block position-relative overflow-hidden">
-                                <img src="img/blog/blog-post-1.jpg" class="img-fluid" alt="Blog Post">
-                            </a>
-                        </div>
-                        <div class="post-content">
-                            <div class="entry-header">
-                                <h3><a href="blog-post.html">Clean Database Design for E-Commerce</a></h3>
-                            </div>
-                            <div class="entry-content open-sans-font">
-                                <p>Modeling products, variants, carts and orders in MySQL so your store stays fast and
-                                    simple to grow...
-                                </p>
-                            </div>
-                        </div>
-                    </article>
-                </div>
-                <!-- Article Ends -->
-                <!-- Pagination Starts -->
-                <div class="col-12 mt-4">
-                    <nav aria-label="Page navigation example">
-                        <ul class="pagination justify-content-center mb-0">
-                            <li class="page-item active"><a class="page-link" href="#">1</a></li>
-                        </ul>
-                    </nav>
-                </div>
-                <!-- Pagination Ends -->
-            </div>
-            <!-- Articles Ends -->
+<body>
+
+    <!-- Preloader -->
+    <div class="preloader" aria-hidden="true">
+        <div class="preloader-core">
+            <div class="preloader-mark">AR</div>
+            <div class="preloader-bar"><i></i></div>
+            <div class="preloader-name">Abdullah Riaz</div>
         </div>
+    </div>
 
+    <!-- Ambient background -->
+    <div class="bg-ambient" aria-hidden="true"></div>
+    <div class="bg-orb orb-1" aria-hidden="true"></div>
+    <div class="bg-orb orb-2" aria-hidden="true"></div>
+
+    <!-- Navigation -->
+    <nav class="site-nav" aria-label="Main navigation">
+        <div class="nav-inner">
+            <a class="brand" href="index.html" aria-label="Abdullah Riaz — home">
+                <span class="brand-mark">AR</span>
+                <span>Abdullah Riaz<small>PHP &amp; Laravel Developer</small></span>
+            </a>
+            <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
+                <span></span><span></span><span></span>
+            </button>
+            <div class="nav-links" id="nav-menu">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="projects.html">Projects</a>
+                <a href="blog.html" class="active" aria-current="page">Blog</a>
+                <a href="contact.html">Contact</a>
+                <a href="document/CV.pdf" class="nav-cta">Resume</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page hero -->
+    <section class="page-hero">
+        <span class="ghost-word" aria-hidden="true">Posts</span>
+        <span class="kicker">my blog</span>
+        <h1>Notes from <span class="grad-text">building</span></h1>
+        <p>Practical write-ups on PHP, Laravel, e-commerce and payments — the things I learn while shipping real
+            projects.</p>
     </section>
 
-    <!-- Template JS Files -->
-    <script src="js/jquery-3.5.0.min.js"></script>
-    <script src="js/styleswitcher.js"></script>
-    <script src="js/preloader.min.js"></script>
-    <script src="js/fm.revealator.jquery.min.js"></script>
-    <script src="js/imagesloaded.pkgd.min.js"></script>
-    <script src="js/masonry.pkgd.min.js"></script>
-    <script src="js/classie.js"></script>
-    <script src="js/cbpGridGallery.js"></script>
-    <script src="js/jquery.hoverdir.js"></script>
-    <script src="js/popper.min.js"></script>
-    <script src="js/bootstrap.js"></script>
-    <script src="js/custom.js"></script>
+    <main>
+        <section class="section" style="padding-top: 40px;" aria-label="Blog posts">
+            <div class="blog-grid">
+                <article class="blog-card card reveal">
+                    <a class="blog-thumb" href="blog-post.html" aria-label="Read: Building a Reusable Laravel API Package">
+                        <img src="img/blog/blog-post-1.jpg" alt="Building a Reusable Laravel API Package" loading="lazy">
+                        <span class="blog-cat">API</span>
+                    </a>
+                    <div class="blog-body">
+                        <h3><a href="blog-post.html">Building a Reusable Laravel API Package</a></h3>
+                        <p class="blog-excerpt">How to structure a clean, testable Laravel service so you can build an
+                            API that stays easy to maintain...</p>
+                        <span class="read-more">Read article
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9" fill="none"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                /></svg>
+                        </span>
+                    </div>
+                </article>
+                <article class="blog-card card reveal" style="--reveal-delay: 0.1s;">
+                    <a class="blog-thumb" href="blog-post.html" aria-label="Read: Integrating Stripe and PayPal Into Your Checkout">
+                        <img src="img/blog/blog-post-1.jpg" alt="Integrating Stripe and PayPal Into Your Checkout"
+                            loading="lazy">
+                        <span class="blog-cat">Payments</span>
+                    </a>
+                    <div class="blog-body">
+                        <h3><a href="blog-post.html">Integrating Stripe &amp; PayPal Into Your Checkout</a></h3>
+                        <p class="blog-excerpt">A practical look at wiring up payment gateways in a Laravel store, from
+                            webhook handling to order confirmation...</p>
+                        <span class="read-more">Read article
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9" fill="none"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                /></svg>
+                        </span>
+                    </div>
+                </article>
+                <article class="blog-card card reveal" style="--reveal-delay: 0.2s;">
+                    <a class="blog-thumb" href="blog-post.html" aria-label="Read: Clean Database Design for E-Commerce">
+                        <img src="img/blog/blog-post-1.jpg" alt="Clean Database Design for E-Commerce" loading="lazy">
+                        <span class="blog-cat">Database</span>
+                    </a>
+                    <div class="blog-body">
+                        <h3><a href="blog-post.html">Clean Database Design for E-Commerce</a></h3>
+                        <p class="blog-excerpt">Modeling products, variants, carts and orders in MySQL so your store
+                            stays fast and simple to grow...</p>
+                        <span class="read-more">Read article
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9" fill="none"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                /></svg>
+                        </span>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
 
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a class="brand" href="index.html">
+                        <span class="brand-mark">AR</span>
+                        <span>Abdullah Riaz<small>PHP &amp; Laravel Developer</small></span>
+                    </a>
+                    <p>Building dynamic web applications, e-commerce platforms and business systems with PHP, Laravel and
+                        MySQL — clean code, professional results.</p>
+                    <div class="footer-social">
+                        <a href="https://www.linkedin.com/in/abdullah-riaz-368643457" target="_blank" rel="noopener"
+                            aria-label="LinkedIn profile">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path
+                                d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                                <rect x="2" y="9" width="4" height="12" /><circle cx="4" cy="4" r="2" /></svg>
+                        </a>
+                        <a href="mailto:abdullahriaaz421@gmail.com" aria-label="Email Abdullah Riaz">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path
+                                d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zm0 3.4L12 13l8-5.6"
+                                fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                                stroke-linejoin="round" /></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Get in Touch</h4>
+                    <ul>
+                        <li><a href="mailto:abdullahriaaz421@gmail.com">abdullahriaaz421@gmail.com</a></li>
+                        <li><a href="https://www.linkedin.com/in/abdullah-riaz-368643457" target="_blank"
+                                rel="noopener">LinkedIn</a></li>
+                        <li><a href="document/CV.pdf">Download Resume</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© 2026 Abdullah Riaz. All rights reserved.</span>
+                <span class="made">designed &amp; built by Abdullah Riaz</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to top -->
+    <button class="to-top" type="button" aria-label="Back to top">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7" /></svg>
+    </button>
+
+    <script src="js/portfolio.js"></script>
 </body>
-
 
 </html>

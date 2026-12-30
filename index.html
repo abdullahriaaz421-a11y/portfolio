@@ -1,11 +1,12 @@
 ﻿<!DOCTYPE html>
 <html lang="en">
 
-
 <head>
     <meta charset="utf-8">
     <title>Abdullah Riaz | PHP &amp; Laravel Developer</title>
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="canonical" href="https://abdullahriaaz421-a11y.github.io/portfolio/">
     <meta name="description"
         content="Abdullah Riaz is a PHP and Laravel Developer specializing in e-commerce development, dynamic web applications, payment gateway integration and modern business solutions.">
     <meta name="keywords"
@@ -15,193 +16,241 @@
         content="Abdullah Riaz is a PHP and Laravel Developer specializing in e-commerce development, dynamic web applications, payment gateway integration and modern business solutions.">
     <meta property="og:type" content="website">
     <meta property="og:image" content="assets/images/abdullah-riaz-profile.png">
+    <meta name="twitter:card" content="summary_large_image">
 
-    <!-- Template Google Fonts -->
-    <link href="https://fonts.googleapis.com/css?family=Poppins:400,400i,500,500i,600,600i,700,700i,800,800i,900,900i"
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap"
         rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,400i,600,600i,700" rel="stylesheet">
 
-    <!-- Template CSS Files -->
-    <link href="css/bootstrap.min.css" rel="stylesheet">
-    <link href="css/preloader.min.css" rel="stylesheet">
-    <link href="css/circle.css" rel="stylesheet">
-    <link href="css/font-awesome.min.css" rel="stylesheet">
-    <link href="css/fm.revealator.jquery.min.css" rel="stylesheet">
-    <link href="css/style.css" rel="stylesheet">
-
-    <!-- CSS Skin File -->
-    <link href="css/skins/blue.css" rel="stylesheet">
-
-    <!-- Live Style Switcher - demo only -->
-    <link rel="alternate stylesheet" type="text/css" title="blue" href="css/skins/blue.css" />
-    <link rel="alternate stylesheet" type="text/css" title="green" href="css/skins/green.css" />
-    <link rel="alternate stylesheet" type="text/css" title="yellow" href="css/skins/yellow.css" />
-    <link rel="alternate stylesheet" type="text/css" title="blueviolet" href="css/skins/blueviolet.css" />
-    <link rel="alternate stylesheet" type="text/css" title="goldenrod" href="css/skins/goldenrod.css" />
-    <link rel="alternate stylesheet" type="text/css" title="magenta" href="css/skins/magenta.css" />
-    <link rel="alternate stylesheet" type="text/css" title="orange" href="css/skins/orange.css" />
-    <link rel="alternate stylesheet" type="text/css" title="purple" href="css/skins/purple.css" />
-    <link rel="alternate stylesheet" type="text/css" title="red" href="css/skins/red.css" />
-    <link rel="alternate stylesheet" type="text/css" title="yellowgreen" href="css/skins/yellowgreen.css" />
-    <link rel="stylesheet" type="text/css" href="css/styleswitcher.css" />
-
-    <!-- Modernizr JS File -->
-    <script src="js/modernizr.custom.js"></script>
+    <!-- Styles -->
+    <link href="css/portfolio.css" rel="stylesheet">
+    <link href="css/portfolio-pages.css" rel="stylesheet">
 </head>
 
 <body class="home">
-    <!-- Live Style Switcher Starts - demo only -->
-    <!-- <div id="switcher" class="">
-        <div class="content-switcher">
-            <h4>STYLE SWITCHER</h4>
-            <ul>
-                <li>
-                    <a href="#" onclick="setActiveStyleSheet('purple');" title="purple" class="color"><img
-                            src="img/styleswitcher/purple.png" alt="purple" /></a>
-                </li>
-                <li>
-                    <a href="#" onclick="setActiveStyleSheet('red');" title="red" class="color"><img
-                            src="img/styleswitcher/red.png" alt="red" /></a>
-                </li>
-                <li>
-                    <a href="#" onclick="setActiveStyleSheet('blueviolet');" title="blueviolet" class="color"><img
-                            src="img/styleswitcher/blueviolet.png" alt="blueviolet" /></a>
-                </li>
-                <li>
-                    <a href="#" onclick="setActiveStyleSheet('blue');" title="blue" class="color"><img
-                            src="img/styleswitcher/blue.png" alt="blue" /></a>
-                </li>
-                <li>
-                    <a href="#" onclick="setActiveStyleSheet('goldenrod');" title="goldenrod" class="color"><img
-                            src="img/styleswitcher/goldenrod.png" alt="goldenrod" /></a>
-                </li>
-                <li>
-                    <a href="#" onclick="setActiveStyleSheet('magenta');" title="magenta" class="color"><img
-                            src="img/styleswitcher/magenta.png" alt="magenta" /></a>
-                </li>
-                <li>
-                    <a href="#" onclick="setActiveStyleSheet('yellowgreen');" title="yellowgreen" class="color"><img
-                            src="img/styleswitcher/yellowgreen.png" alt="yellowgreen" /></a>
-                </li>
-                <li>
-                    <a href="#" onclick="setActiveStyleSheet('orange');" title="orange" class="color"><img
-                            src="img/styleswitcher/orange.png" alt="orange" /></a>
-                </li>
-                <li>
-                    <a href="#" onclick="setActiveStyleSheet('green');" title="green" class="color"><img
-                            src="img/styleswitcher/green.png" alt="green" /></a>
-                </li>
-                <li>
-                    <a href="#" onclick="setActiveStyleSheet('yellow');" title="yellow" class="color"><img
-                            src="img/styleswitcher/yellow.png" alt="yellow" /></a>
-                </li>
-            </ul>
-            <div id="hideSwitcher">&times;</div>
+
+    <!-- Preloader -->
+    <div class="preloader" aria-hidden="true">
+        <div class="preloader-core">
+            <div class="preloader-mark">AR</div>
+            <div class="preloader-bar"><i></i></div>
+            <div class="preloader-name">Abdullah Riaz</div>
         </div>
     </div>
-    <div id="showSwitcher" class="styleSecondColor"><i class="fa fa-cog fa-spin"></i></div> -->
-    <!-- Live Style Switcher Ends - demo only -->
-    <!-- Header Starts -->
-    <header class="header" id="navbar-collapse-toggle">
-        <!-- Fixed Navigation Starts -->
-        <ul class="icon-menu d-none d-lg-block revealator-slideup revealator-once revealator-delay1">
-            <li class="icon-box active">
-                <i class="fa fa-home"></i>
-                <a href="index.html">
-                    <h2>Home</h2>
-                </a>
-            </li>
-            <li class="icon-box">
-                <i class="fa fa-user"></i>
-                <a href="about.html">
-                    <h2>About</h2>
-                </a>
-            </li>
-            <li class="icon-box">
-                <i class="fa fa-briefcase"></i>
-                <a href="projects.html">
-                    <h2>Projects</h2>
-                </a>
-            </li>
-            <li class="icon-box">
-                <i class="fa fa-envelope-open"></i>
-                <a href="contact.html">
-                    <h2>Contact</h2>
-                </a>
-            </li>
-            <li class="icon-box">
-                <i class="fa fa-comments"></i>
-                <a href="blog.html">
-                    <h2>Blog</h2>
-                </a>
-            </li>
-        </ul>
-        <!-- Fixed Navigation Ends -->
-        <!-- Mobile Menu Starts -->
-        <nav role="navigation" class="d-block d-lg-none">
-            <div id="menuToggle">
-                <input type="checkbox" />
-                <span></span>
-                <span></span>
-                <span></span>
-                <ul class="list-unstyled" id="menu">
-                    <li class="active"><a href="index.html"><i class="fa fa-home"></i><span>Home</span></a></li>
-                    <li><a href="about.html"><i class="fa fa-user"></i><span>About</span></a></li>
-                    <li><a href="projects.html"><i class="fa fa-folder-open"></i><span>Portfolio</span></a></li>
-                    <li><a href="contact.html"><i class="fa fa-envelope-open"></i><span>Contact</span></a></li>
-                    <li><a href="blog.html"><i class="fa fa-comments"></i><span>Blog</span></a></li>
-                </ul>
+
+    <!-- Ambient background -->
+    <div class="bg-ambient" aria-hidden="true"></div>
+    <div class="bg-orb orb-1" aria-hidden="true"></div>
+    <div class="bg-orb orb-2" aria-hidden="true"></div>
+
+    <!-- Navigation -->
+    <nav class="site-nav" aria-label="Main navigation">
+        <div class="nav-inner">
+            <a class="brand" href="index.html" aria-label="Abdullah Riaz — home">
+                <span class="brand-mark">AR</span>
+                <span>Abdullah Riaz<small>PHP &amp; Laravel Developer</small></span>
+            </a>
+            <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
+                <span></span><span></span><span></span>
+            </button>
+            <div class="nav-links" id="nav-menu">
+                <a href="index.html" class="active" aria-current="page">Home</a>
+                <a href="about.html">About</a>
+                <a href="projects.html">Projects</a>
+                <a href="blog.html">Blog</a>
+                <a href="contact.html">Contact</a>
+                <a href="document/CV.pdf" class="nav-cta">Resume</a>
             </div>
-        </nav>
-        <!-- Mobile Menu Ends -->
-    </header>
-    <!-- Header Ends -->
-    <!-- Main Content Starts -->
-    <section
-        class="container-fluid main-container container-home p-0 revealator-slideup revealator-once revealator-delay1">
-        <div class="color-block d-none d-lg-block"></div>
-        <div class="row home-details-container align-items-center">
-            <div class="col-lg-4 bg position-fixed d-none d-lg-block"></div>
-            <div class="col-12 col-lg-8 offset-lg-4 home-details text-left text-sm-center text-lg-left">
-                <div>
-                    <img src="img/myimg.JPG" class="img-fluid main-img-mobile d-none d-sm-block d-lg-none"
-                        alt="my picture" />
-                    <h6 class="text-uppercase open-sans-font mb-0 d-block d-sm-none d-lg-block">hi there !</h6>
-                    <div class="showName"></div>
-                    <p class="open-sans-font">I'm Abdullah Riaz, a passionate PHP & Laravel developer with practical
-                        experience building dynamic web applications and e-commerce platforms. I design clean backends,
-                        robust database structures and payment gateway integrations, and I'm constantly pushing toward
-                        becoming a senior Laravel developer delivering production-grade, scalable applications.</p>
-                    <a href="about.html" class="btn btn-about">more about me</a>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <header class="hero">
+        <div class="hero-inner">
+            <div class="hero-copy">
+                <span class="hello">hi there!</span>
+                <h1 class="hero-name">I'm <span class="grad-text">Abdullah Riaz</span></h1>
+                <p class="hero-typed-line">A&nbsp;<span data-typed="PHP Developer|Laravel Developer|Web Developer">PHP Developer</span></p>
+                <p class="hero-bio">Passionate about building <strong>dynamic web applications</strong> and <strong>e-commerce
+                        platforms</strong>. I design clean backends, robust database structures and payment gateway
+                    integrations — and I'm constantly pushing toward becoming a senior Laravel developer delivering
+                    production-grade, scalable applications.</p>
+                <div class="hero-ctas">
+                    <a href="about.html" class="btn btn-primary" data-magnetic>
+                        <span class="btn-label">More about me
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                        </span>
+                    </a>
+                    <a href="projects.html" class="btn btn-ghost">
+                        <span class="btn-label">View projects</span>
+                    </a>
+                </div>
+                <div class="hero-meta">
+                    <div class="meta-item"><b>6+</b><span>Months Experience</span></div>
+                    <div class="meta-item"><b>3</b><span>Featured Projects</span></div>
+                    <div class="meta-item"><b>10</b><span>Core Technologies</span></div>
+                </div>
+            </div>
+            <div class="hero-visual reveal reveal-right">
+                <div class="hero-photo-wrap">
+                    <img class="hero-photo" src="assets/images/abdullah-riaz-profile.png" alt="Portrait of Abdullah Riaz">
+                    <span class="float-chip chip-laravel">Laravel</span>
+                    <span class="float-chip chip-php">PHP</span>
+                    <span class="float-chip chip-mysql">MySQL</span>
+                    <span class="float-chip chip-api">REST API</span>
                 </div>
             </div>
         </div>
-    </section>
-    <!-- Main Content Ends -->
+        <div class="scroll-cue" aria-hidden="true"></div>
+    </header>
 
-    <!-- Template JS Files -->
-    <script src="js/jquery-3.5.0.min.js"></script>
-    <script src="js/styleswitcher.js"></script>
-    <script src="js/preloader.min.js"></script>
-    <script src="js/fm.revealator.jquery.min.js"></script>
-    <script src="js/imagesloaded.pkgd.min.js"></script>
-    <script src="js/masonry.pkgd.min.js"></script>
-    <script src="js/classie.js"></script>
-    <script src="js/cbpGridGallery.js"></script>
-    <script src="js/jquery.hoverdir.js"></script>
-    <script src="js/popper.min.js"></script>
-    <script src="js/bootstrap.js"></script>
-    <script src="js/custom.js"></script>
-    <script src="js/typed.js"></script>
-    <script>
-        var typed = new Typed('.showName', {
-            strings: ["<h1><span class='text-white'>I'm</span> Abdullah Riaz</h1>", "<h1><span class='text-white'>I'm</span> PHP Developer</h1>", "<h1><span class='text-white'>I'm</span> Laravel Developer</h1>", "<h1><span class='text-white'>I'm</span> Web Developer</h1>"],
-            typeSpeed: 60,
-            backSpeed: 60,
-            loop: true,
-            showCursor: false
-        });
-    </script>
+    <main>
+        <!-- Featured work -->
+        <section class="section" aria-labelledby="featured-title">
+            <div class="section-head reveal">
+                <span class="kicker">featured work</span>
+                <h2 id="featured-title">Projects I'm <span class="grad-text">proud of</span></h2>
+                <p>Three builds that show how I approach e-commerce, business systems and web applications with PHP and
+                    Laravel.</p>
+            </div>
+            <div class="mini-grid">
+                <a class="mini-card card reveal tilt" href="projects.html" style="--reveal-delay: 0s;">
+                    <span class="mini-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24"><path
+                            d="M6 6h15l-1.5 9H7.5L5 3H2m4 18a1 1 0 1 0 0-2 1 1 0 0 0 0 2zm10 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2z" /></svg>
+                    </span>
+                    <h3>Complete E-Commerce Store</h3>
+                    <p>Product management, shopping cart, secure checkout with PayPal &amp; Stripe integration — built
+                        with Laravel and MySQL.</p>
+                    <span class="mini-link" aria-hidden="true">
+                        <svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8" /></svg>
+                    </span>
+                </a>
+                <a class="mini-card card reveal tilt" href="projects.html" style="--reveal-delay: 0.1s;">
+                    <span class="mini-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24"><path
+                            d="M4 4h16v12H4zM4 20h16M8 20v-4M16 20v-4M8 8h8v4H8z" /></svg>
+                    </span>
+                    <h3>Point of Sale (POS) System</h3>
+                    <p>Managing products, categories, orders, sales records and simple reporting in a clean, responsive
+                        interface.</p>
+                    <span class="mini-link" aria-hidden="true">
+                        <svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8" /></svg>
+                    </span>
+                </a>
+                <a class="mini-card card reveal tilt" href="projects.html" style="--reveal-delay: 0.2s;">
+                    <span class="mini-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24"><path
+                            d="M4 5h16v10H4zM4 19h16M8 9h8M8 12h5" /></svg>
+                    </span>
+                    <h3>Business Web Applications</h3>
+                    <p>Dynamic, responsive and database-driven business applications, built with a focus on clean code and
+                        a professional user experience.</p>
+                    <span class="mini-link" aria-hidden="true">
+                        <svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8" /></svg>
+                    </span>
+                </a>
+            </div>
+        </section>
+
+        <!-- What I do -->
+        <section class="section" aria-labelledby="services-title">
+            <div class="section-head reveal">
+                <span class="kicker">what I do</span>
+                <h2 id="services-title">Skills &amp; <span class="grad-text">services</span></h2>
+                <p>From a single feature to a complete platform — here's where I add the most value.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card card reveal">
+                    <span class="svc-num">01</span>
+                    <h3>E-Commerce Development</h3>
+                    <p>Complete stores with product management, shopping carts, secure checkout and PayPal &amp; Stripe
+                        payment gateway integration on a MySQL-backed Laravel backend.</p>
+                </div>
+                <div class="service-card card reveal" style="--reveal-delay: 0.1s;">
+                    <span class="svc-num">02</span>
+                    <h3>Business Web Applications</h3>
+                    <p>Dynamic, responsive and database-driven applications — POS systems, reporting and clean,
+                        professional user interfaces built with Laravel and Bootstrap.</p>
+                </div>
+                <div class="service-card card reveal" style="--reveal-delay: 0.15s;">
+                    <span class="svc-num">03</span>
+                    <h3>APIs &amp; Database Design</h3>
+                    <p>Clean, testable API services and well-structured MySQL schemas that keep applications fast and
+                        easy to maintain as they grow.</p>
+                </div>
+                <div class="service-card card reveal" style="--reveal-delay: 0.2s;">
+                    <span class="svc-num">04</span>
+                    <h3>Payment Gateway Integration</h3>
+                    <p>Reliable integration of PayPal and Stripe — from checkout to webhook handling and order
+                        confirmation, so payments arrive the way they're supposed to.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a class="brand" href="index.html">
+                        <span class="brand-mark">AR</span>
+                        <span>Abdullah Riaz<small>PHP &amp; Laravel Developer</small></span>
+                    </a>
+                    <p>Building dynamic web applications, e-commerce platforms and business systems with PHP, Laravel and
+                        MySQL — clean code, professional results.</p>
+                    <div class="footer-social">
+                        <a href="https://www.linkedin.com/in/abdullah-riaz-368643457" target="_blank" rel="noopener"
+                            aria-label="LinkedIn profile">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path
+                                d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                                <rect x="2" y="9" width="4" height="12" /><circle cx="4" cy="4" r="2" /></svg>
+                        </a>
+                        <a href="mailto:abdullahriaaz421@gmail.com" aria-label="Email Abdullah Riaz">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path
+                                d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zm0 3.4L12 13l8-5.6"
+                                fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                                stroke-linejoin="round" /></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Get in Touch</h4>
+                    <ul>
+                        <li><a href="mailto:abdullahriaaz421@gmail.com">abdullahriaaz421@gmail.com</a></li>
+                        <li><a href="https://www.linkedin.com/in/abdullah-riaz-368643457" target="_blank"
+                                rel="noopener">LinkedIn</a></li>
+                        <li><a href="document/CV.pdf">Download Resume</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© 2026 Abdullah Riaz. All rights reserved.</span>
+                <span class="made">designed &amp; built by Abdullah Riaz</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to top -->
+    <button class="to-top" type="button" aria-label="Back to top">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7" /></svg>
+    </button>
+
+    <script src="js/portfolio.js"></script>
 </body>
 
 </html>

@@ -1,329 +1,300 @@
 <!DOCTYPE html>
 <html lang="en">
 
-
 <head>
     <meta charset="utf-8">
     <title>Projects | Abdullah Riaz - PHP &amp; Laravel Developer</title>
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Featured projects by Abdullah Riaz: a complete e-commerce store, a Point of Sale system and business web applications built with PHP, Laravel, MySQL and responsive design.">
-    <meta name="keywords" content="Abdullah Riaz, PHP Projects, Laravel Projects, E-Commerce Store, POS System, Business Web Applications">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="canonical" href="https://abdullahriaaz421-a11y.github.io/portfolio/projects.html">
+    <meta name="description"
+        content="Featured projects by Abdullah Riaz: a complete e-commerce store, a Point of Sale system and business web applications built with PHP, Laravel, MySQL and responsive design.">
+    <meta name="keywords"
+        content="Abdullah Riaz, PHP Projects, Laravel Projects, E-Commerce Store, POS System, Business Web Applications">
     <meta property="og:title" content="Projects | Abdullah Riaz - PHP & Laravel Developer">
-    <meta property="og:description" content="Featured projects by Abdullah Riaz: a complete e-commerce store, a Point of Sale system and business web applications built with PHP, Laravel and MySQL.">
+    <meta property="og:description"
+        content="Featured projects by Abdullah Riaz: a complete e-commerce store, a Point of Sale system and business web applications built with PHP, Laravel and MySQL.">
     <meta property="og:type" content="website">
     <meta property="og:image" content="assets/images/abdullah-riaz-profile.png">
+    <meta name="twitter:card" content="summary_large_image">
 
-    <!-- Template Google Fonts -->
-    <link href="https://fonts.googleapis.com/css?family=Poppins:400,400i,500,500i,600,600i,700,700i,800,800i,900,900i"
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap"
         rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,400i,600,600i,700" rel="stylesheet">
 
-    <!-- Template CSS Files -->
-    <link href="css/bootstrap.min.css" rel="stylesheet">
-    <link href="css/preloader.min.css" rel="stylesheet">
-    <link href="css/circle.css" rel="stylesheet">
-    <link href="css/font-awesome.min.css" rel="stylesheet">
-    <link href="css/fm.revealator.jquery.min.css" rel="stylesheet">
-    <link href="css/style.css" rel="stylesheet">
-
-    <!-- CSS Skin File -->
-    <link href="css/skins/blue.css" rel="stylesheet">
-
-    <!-- Live Style Switcher - demo only -->
-    <link rel="alternate stylesheet" type="text/css" title="blue" href="css/skins/blue.css" />
-    <link rel="alternate stylesheet" type="text/css" title="green" href="css/skins/green.css" />
-    <link rel="alternate stylesheet" type="text/css" title="yellow" href="css/skins/yellow.css" />
-    <link rel="alternate stylesheet" type="text/css" title="blueviolet" href="css/skins/blueviolet.css" />
-    <link rel="alternate stylesheet" type="text/css" title="goldenrod" href="css/skins/goldenrod.css" />
-    <link rel="alternate stylesheet" type="text/css" title="magenta" href="css/skins/magenta.css" />
-    <link rel="alternate stylesheet" type="text/css" title="orange" href="css/skins/orange.css" />
-    <link rel="alternate stylesheet" type="text/css" title="purple" href="css/skins/purple.css" />
-    <link rel="alternate stylesheet" type="text/css" title="red" href="css/skins/red.css" />
-    <link rel="alternate stylesheet" type="text/css" title="yellowgreen" href="css/skins/yellowgreen.css" />
-    <link rel="stylesheet" type="text/css" href="css/styleswitcher.css" />
-
-    <!-- Modernizr JS File -->
-    <script src="js/modernizr.custom.js"></script>
+    <!-- Styles -->
+    <link href="css/portfolio.css" rel="stylesheet">
+    <link href="css/portfolio-pages.css" rel="stylesheet">
 </head>
 
-<body class="portfolio">
-    <!-- Live Style Switcher Starts - demo only -->
-    <!-- <div id="switcher" class="">
-        <div class="content-switcher">
-            <h4>STYLE SWITCHER</h4>
-            <ul>
-                <li>
-                    <a href="#" onclick="setActiveStyleSheet('purple');" title="purple" class="color"><img
-                            src="img/styleswitcher/purple.png" alt="purple" /></a>
-                </li>
-                <li>
-                    <a href="#" onclick="setActiveStyleSheet('red');" title="red" class="color"><img
-                            src="img/styleswitcher/red.png" alt="red" /></a>
-                </li>
-                <li>
-                    <a href="#" onclick="setActiveStyleSheet('blueviolet');" title="blueviolet" class="color"><img
-                            src="img/styleswitcher/blueviolet.png" alt="blueviolet" /></a>
-                </li>
-                <li>
-                    <a href="#" onclick="setActiveStyleSheet('blue');" title="blue" class="color"><img
-                            src="img/styleswitcher/blue.png" alt="blue" /></a>
-                </li>
-                <li>
-                    <a href="#" onclick="setActiveStyleSheet('goldenrod');" title="goldenrod" class="color"><img
-                            src="img/styleswitcher/goldenrod.png" alt="goldenrod" /></a>
-                </li>
-                <li>
-                    <a href="#" onclick="setActiveStyleSheet('magenta');" title="magenta" class="color"><img
-                            src="img/styleswitcher/magenta.png" alt="magenta" /></a>
-                </li>
-                <li>
-                    <a href="#" onclick="setActiveStyleSheet('yellowgreen');" title="yellowgreen" class="color"><img
-                            src="img/styleswitcher/yellowgreen.png" alt="yellowgreen" /></a>
-                </li>
-                <li>
-                    <a href="#" onclick="setActiveStyleSheet('orange');" title="orange" class="color"><img
-                            src="img/styleswitcher/orange.png" alt="orange" /></a>
-                </li>
-                <li>
-                    <a href="#" onclick="setActiveStyleSheet('green');" title="green" class="color"><img
-                            src="img/styleswitcher/green.png" alt="green" /></a>
-                </li>
-                <li>
-                    <a href="#" onclick="setActiveStyleSheet('yellow');" title="yellow" class="color"><img
-                            src="img/styleswitcher/yellow.png" alt="yellow" /></a>
-                </li>
-            </ul>
+<body>
 
-            <div id="hideSwitcher">&times;</div>
+    <!-- Preloader -->
+    <div class="preloader" aria-hidden="true">
+        <div class="preloader-core">
+            <div class="preloader-mark">AR</div>
+            <div class="preloader-bar"><i></i></div>
+            <div class="preloader-name">Abdullah Riaz</div>
         </div>
     </div>
-    <div id="showSwitcher" class="styleSecondColor"><i class="fa fa-cog fa-spin"></i></div> -->
-    <!-- Live Style Switcher Ends - demo only -->
-    <!-- Header Starts -->
-    <header class="header" id="navbar-collapse-toggle">
-        <!-- Fixed Navigation Starts -->
-        <ul class="icon-menu d-none d-lg-block revealator-slideup revealator-once revealator-delay1">
-            <li class="icon-box">
-                <i class="fa fa-home"></i>
-                <a href="index.html">
-                    <h2>Home</h2>
-                </a>
-            </li>
-            <li class="icon-box">
-                <i class="fa fa-user"></i>
-                <a href="about.html">
-                    <h2>About</h2>
-                </a>
-            </li>
-            <li class="icon-box active">
-                <i class="fa fa-briefcase"></i>
-                <a href="projects.html">
-                    <h2>Projects</h2>
-                </a>
-            </li>
-            <li class="icon-box">
-                <i class="fa fa-envelope-open"></i>
-                <a href="contact.html">
-                    <h2>Contact</h2>
-                </a>
-            </li>
-            <li class="icon-box">
-                <i class="fa fa-comments"></i>
-                <a href="blog.html">
-                    <h2>Blog</h2>
-                </a>
-            </li>
-        </ul>
-        <!-- Fixed Navigation Ends -->
-        <!-- Mobile Menu Starts -->
-        <nav role="navigation" class="d-block d-lg-none">
-            <div id="menuToggle">
-                <input type="checkbox" />
-                <span></span>
-                <span></span>
-                <span></span>
-                <ul class="list-unstyled" id="menu">
-                    <li><a href="index.html"><i class="fa fa-home"></i><span>Home</span></a></li>
-                    <li><a href="about.html"><i class="fa fa-user"></i><span>About</span></a></li>
-                    <li class="active"><a href="projects.html"><i
-                                class="fa fa-folder-open"></i><span>Projects</span></a></li>
-                    <li><a href="contact.html"><i class="fa fa-envelope-open"></i><span>Contact</span></a></li>
-                    <li><a href="blog.html"><i class="fa fa-comments"></i><span>Blog</span></a></li>
-                </ul>
+
+    <!-- Ambient background -->
+    <div class="bg-ambient" aria-hidden="true"></div>
+    <div class="bg-orb orb-1" aria-hidden="true"></div>
+    <div class="bg-orb orb-2" aria-hidden="true"></div>
+
+    <!-- Navigation -->
+    <nav class="site-nav" aria-label="Main navigation">
+        <div class="nav-inner">
+            <a class="brand" href="index.html" aria-label="Abdullah Riaz — home">
+                <span class="brand-mark">AR</span>
+                <span>Abdullah Riaz<small>PHP &amp; Laravel Developer</small></span>
+            </a>
+            <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
+                <span></span><span></span><span></span>
+            </button>
+            <div class="nav-links" id="nav-menu">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="projects.html" class="active" aria-current="page">Projects</a>
+                <a href="blog.html">Blog</a>
+                <a href="contact.html">Contact</a>
+                <a href="document/CV.pdf" class="nav-cta">Resume</a>
             </div>
-        </nav>
-        <!-- Mobile Menu Ends -->
-    </header>
-    <!-- Header Ends -->
-    <!-- Page Title Starts -->
-    <section class="title-section text-left text-sm-center revealator-slideup revealator-once revealator-delay1">
-        <h1>my <span>Projects</span></h1>
-        <span class="title-bg">works</span>
-    </section>
-    <!-- Page Title Ends -->
-    <!-- Main Content Starts -->
-    <section class="main-content text-center revealator-slideup revealator-once revealator-delay1">
-        <div id="grid-gallery" class="container grid-gallery">
-            <!-- Portfolio Grid Starts -->
-            <section class="grid-wrap">
-                <ul class="row grid">
-                    <!-- Project Starts -->
-                    <li>
-                        <figure>
-                            <img src="assets/images/projects/ecommerce-store.png"
-                                alt="Complete E-Commerce Store - storefront screenshot" />
-                            <div><span>Complete E-Commerce Store</span></div>
-                        </figure>
-                    </li>
-                    <!-- Project Ends -->
-                    <!-- Project Starts -->
-                    <li>
-                        <figure>
-                            <img src="assets/images/projects/pos-system.png"
-                                alt="Point of Sale POS System - dashboard screenshot" />
-                            <div><span>Point of Sale (POS) System</span></div>
-                        </figure>
-                    </li>
-                    <!-- Project Ends -->
-                    <!-- Project Starts -->
-                    <li>
-                        <figure>
-                            <img src="assets/images/projects/business-apps.png"
-                                alt="Business Web Applications - order and billing screen screenshot" />
-                            <div><span>Business Web Applications</span></div>
-                        </figure>
-                    </li>
-                    <!-- Project Ends -->
-                </ul>
-            </section>
-            <!-- Portfolio Grid Ends -->
-            <!-- Portfolio Details Starts -->
-            <section class="slideshow">
-                <ul>
-                    <!-- Project Detail Starts -->
-                    <li>
-                        <figure>
-                            <!-- Project Details Starts -->
-                            <figcaption>
-                                <h3>Complete E-Commerce Store</h3>
-                                <div class="row open-sans-font">
-                                    <div class="col-12 col-sm-6 mb-2">
-                                        <i class="fa fa-file-text-o pr-2"></i><span class="project-label">Project
-                                        </span>: <span class="ft-wt-600 uppercase">E-Commerce Platform</span>
-                                    </div>
-                                    <div class="col-12 col-sm-12 mb-2">
-                                        <i class="fa fa-code pr-2"></i><span class="project-label">Languages
-                                        </span>: <span class="ft-wt-600 uppercase">PHP, Laravel, MySQL,
-                                            Bootstrap 5</span>
-                                    </div>
-                                    <div class="col-12 mb-2">
-                                        A complete e-commerce store with product management, shopping cart, secure
-                                        checkout and PayPal &amp; Stripe payment gateway integration, built with a
-                                        responsive Bootstrap layout and a MySQL database.
-                                    </div>
-                                </div>
-                            </figcaption>
-                            <!-- Project Details Ends -->
-                            <!-- Main Project Content Starts -->
-                            <img src="assets/images/projects/ecommerce-store.png"
-                                alt="Complete E-Commerce Store - storefront screenshot" />
-                            <img src="assets/images/projects/ecommerce-checkout.png"
-                                alt="Complete E-Commerce Store - checkout page with Stripe and PayPal payment options" />
-                            <!-- Main Project Content Ends -->
-                        </figure>
-                    </li>
-                    <!-- Project Detail Ends -->
-                    <!-- Project Detail Starts -->
-                    <li>
-                        <figure>
-                            <!-- Project Details Starts -->
-                            <figcaption>
-                                <h3>Point of Sale (POS) System</h3>
-                                <div class="row open-sans-font">
-                                    <div class="col-12 col-sm-6 mb-2">
-                                        <i class="fa fa-file-text-o pr-2"></i><span class="project-label">Project
-                                        </span>: <span class="ft-wt-600 uppercase">Business Management
-                                            Software</span>
-                                    </div>
-                                    <div class="col-12 col-sm-12 mb-2">
-                                        <i class="fa fa-code pr-2"></i><span class="project-label">Languages
-                                        </span>: <span class="ft-wt-600 uppercase">PHP, Laravel, MySQL,
-                                            jQuery</span>
-                                    </div>
-                                    <div class="col-12 mb-2">
-                                        A point of sale system for managing products, categories, orders, sales
-                                        records and simple reporting with a clean, responsive interface.
-                                    </div>
-                                </div>
-                            </figcaption>
-                            <!-- Project Details Ends -->
-                            <!-- Main Project Content Starts -->
-                            <img src="assets/images/projects/pos-system.png"
-                                alt="Point of Sale POS System - dashboard screenshot" />
-                            <!-- Main Project Content Ends -->
-                        </figure>
-                    </li>
-                    <!-- Project Detail Ends -->
-                    <!-- Project Detail Starts -->
-                    <li>
-                        <figure>
-                            <!-- Project Details Starts -->
-                            <figcaption>
-                                <h3>Business Web Applications</h3>
-                                <div class="row open-sans-font">
-                                    <div class="col-12 col-sm-6 mb-2">
-                                        <i class="fa fa-file-text-o pr-2"></i><span class="project-label">Project
-                                        </span>: <span class="ft-wt-600 uppercase">Web Application
-                                            Development</span>
-                                    </div>
-                                    <div class="col-12 col-sm-12 mb-2">
-                                        <i class="fa fa-code pr-2"></i><span class="project-label">Languages
-                                        </span>: <span class="ft-wt-600 uppercase">PHP, Laravel, MySQL,
-                                            Bootstrap 5</span>
-                                    </div>
-                                    <div class="col-12 mb-2">
-                                        Dynamic, responsive and database-driven business web applications built
-                                        with PHP and Laravel to support everyday operational needs, with a focus on
-                                        clean code and a professional user experience.
-                                    </div>
-                                </div>
-                            </figcaption>
-                            <!-- Project Details Ends -->
-                            <!-- Main Project Content Starts -->
-                            <img src="assets/images/projects/business-apps.png"
-                                alt="Business Web Applications - order and billing screen screenshot" />
-                            <!-- Main Project Content Ends -->
-                        </figure>
-                    </li>
-                    <!-- Project Detail Ends -->
-                </ul>
-                <!-- Portfolio Navigation Starts -->
-                <nav>
-                    <span class="icon nav-prev"><img src="img/projects/navigation/left-arrow.png" alt="previous"></span>
-                    <span class="icon nav-next"><img src="img/projects/navigation/right-arrow.png" alt="next"></span>
-                    <span class="nav-close"><img src="img/projects/navigation/close-button.png" alt="close">
-                    </span>
-                </nav>
-                <!-- Portfolio Navigation Ends -->
-            </section>
         </div>
+    </nav>
+
+    <!-- Page hero -->
+    <section class="page-hero">
+        <span class="ghost-word" aria-hidden="true">Works</span>
+        <span class="kicker">my projects</span>
+        <h1>Things I've <span class="grad-text">built</span></h1>
+        <p>Three featured builds across e-commerce, point-of-sale and business web applications — each one a complete,
+            production-minded project.</p>
     </section>
-    <!-- Main Content Ends -->
 
-    <!-- Template JS Files -->
-    <script src="js/jquery-3.5.0.min.js"></script>
-    <script src="js/styleswitcher.js"></script>
-    <script src="js/preloader.min.js"></script>
-    <script src="js/fm.revealator.jquery.min.js"></script>
-    <script src="js/imagesloaded.pkgd.min.js"></script>
-    <script src="js/masonry.pkgd.min.js"></script>
-    <script src="js/classie.js"></script>
-    <script src="js/cbpGridGallery.js"></script>
-    <script src="js/jquery.hoverdir.js"></script>
-    <script src="js/popper.min.js"></script>
-    <script src="js/bootstrap.js"></script>
-    <script src="js/custom.js"></script>
+    <main>
+        <!-- Project cards -->
+        <section class="section" style="padding-top: 40px;" aria-label="Featured projects">
+            <div class="projects-grid">
+                <article class="project-card card reveal tilt">
+                    <div class="project-media">
+                        <img src="assets/images/projects/ecommerce-store.png"
+                            alt="Complete E-Commerce Store — storefront screenshot" loading="lazy">
+                    </div>
+                    <div class="project-body">
+                        <span class="p-cat">E-Commerce Platform</span>
+                        <h3>Complete E-Commerce Store</h3>
+                        <p>A complete e-commerce store with product management, shopping cart, secure checkout and PayPal
+                            &amp; Stripe payment gateway integration, built with a responsive Bootstrap layout and a MySQL
+                            database.</p>
+                        <div class="project-tags">
+                            <span class="badge-tech">PHP</span>
+                            <span class="badge-tech">Laravel</span>
+                            <span class="badge-tech">MySQL</span>
+                            <span class="badge-tech">Bootstrap 5</span>
+                            <span class="badge-tech">PayPal</span>
+                            <span class="badge-tech">Stripe</span>
+                        </div>
+                    </div>
+                    <a class="p-open" href="#ecommerce" aria-label="View Complete E-Commerce Store details">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                    </a>
+                </article>
+                <article class="project-card card reveal tilt" style="--reveal-delay: 0.1s;">
+                    <div class="project-media">
+                        <img src="assets/images/projects/pos-system.png"
+                            alt="Point of Sale (POS) System — dashboard screenshot" loading="lazy">
+                    </div>
+                    <div class="project-body">
+                        <span class="p-cat">Business Management Software</span>
+                        <h3>Point of Sale (POS) System</h3>
+                        <p>A point of sale system for managing products, categories, orders, sales records and simple
+                            reporting with a clean, responsive interface.</p>
+                        <div class="project-tags">
+                            <span class="badge-tech">PHP</span>
+                            <span class="badge-tech">Laravel</span>
+                            <span class="badge-tech">MySQL</span>
+                            <span class="badge-tech">jQuery</span>
+                        </div>
+                    </div>
+                    <a class="p-open" href="#pos" aria-label="View Point of Sale (POS) System details">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                    </a>
+                </article>
+                <article class="project-card card reveal tilt" style="--reveal-delay: 0.2s;">
+                    <div class="project-media">
+                        <img src="assets/images/projects/business-apps.png"
+                            alt="Business Web Applications — order and billing screen screenshot" loading="lazy">
+                    </div>
+                    <div class="project-body">
+                        <span class="p-cat">Web Application Development</span>
+                        <h3>Business Web Applications</h3>
+                        <p>Dynamic, responsive and database-driven business web applications built with PHP and Laravel to
+                            support everyday operational needs, with a focus on clean code and a professional user
+                            experience.</p>
+                        <div class="project-tags">
+                            <span class="badge-tech">PHP</span>
+                            <span class="badge-tech">Laravel</span>
+                            <span class="badge-tech">MySQL</span>
+                            <span class="badge-tech">Bootstrap 5</span>
+                        </div>
+                    </div>
+                    <a class="p-open" href="#business-apps" aria-label="View Business Web Applications details">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            /></svg>
+                    </a>
+                </article>
+            </div>
+        </section>
 
+        <hr class="hr-grad" style="max-width: 1200px; margin-left: auto; margin-right: auto;">
+
+        <!-- Project details -->
+        <section class="section" style="padding-top: 40px;" aria-label="Project details">
+            <div class="project-detail" id="ecommerce">
+                <div class="pd-media dual reveal reveal-left">
+                    <img src="assets/images/projects/ecommerce-store.png"
+                        alt="Complete E-Commerce Store — storefront screenshot" loading="lazy">
+                    <img src="assets/images/projects/ecommerce-checkout.png"
+                        alt="Complete E-Commerce Store — checkout page with Stripe and PayPal payment options"
+                        loading="lazy">
+                </div>
+                <div class="pd-copy reveal reveal-right">
+                    <span class="kicker">e-commerce platform</span>
+                    <h2>Complete E-Commerce Store</h2>
+                    <p>A complete e-commerce store with product management, shopping cart, secure checkout and PayPal
+                        &amp; Stripe payment gateway integration, built with a responsive Bootstrap layout and a MySQL
+                        database.</p>
+                    <ul class="pd-facts">
+                        <li><span class="k">Project type</span><span>E-Commerce Platform</span></li>
+                        <li><span class="k">Stack</span><span>PHP, Laravel, MySQL, Bootstrap 5</span></li>
+                        <li><span class="k">Payments</span><span>PayPal &amp; Stripe gateway integration</span></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="project-detail flip" id="pos">
+                <div class="pd-media reveal reveal-left">
+                    <img src="assets/images/projects/pos-system.png"
+                        alt="Point of Sale (POS) System — dashboard screenshot" loading="lazy">
+                </div>
+                <div class="pd-copy reveal reveal-right">
+                    <span class="kicker">business management software</span>
+                    <h2>Point of Sale (POS) System</h2>
+                    <p>A point of sale system for managing products, categories, orders, sales records and simple
+                        reporting with a clean, responsive interface.</p>
+                    <ul class="pd-facts">
+                        <li><span class="k">Project type</span><span>Business Management Software</span></li>
+                        <li><span class="k">Stack</span><span>PHP, Laravel, MySQL, jQuery</span></li>
+                        <li><span class="k">Features</span><span>Products, categories, orders, sales records, simple
+                            reporting</span></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="project-detail" id="business-apps">
+                <div class="pd-media reveal reveal-left">
+                    <img src="assets/images/projects/business-apps.png"
+                        alt="Business Web Applications — order and billing screen screenshot" loading="lazy">
+                </div>
+                <div class="pd-copy reveal reveal-right">
+                    <span class="kicker">web application development</span>
+                    <h2>Business Web Applications</h2>
+                    <p>Dynamic, responsive and database-driven business web applications built with PHP and Laravel to
+                        support everyday operational needs, with a focus on clean code and a professional user
+                        experience.</p>
+                    <ul class="pd-facts">
+                        <li><span class="k">Project type</span><span>Web Application Development</span></li>
+                        <li><span class="k">Stack</span><span>PHP, Laravel, MySQL, Bootstrap 5</span></li>
+                        <li><span class="k">Focus</span><span>Clean code, professional user experience</span></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="section" aria-label="Work with me">
+            <div class="card reveal"
+                style="text-align:center; padding: 48px 24px; background: linear-gradient(135deg, rgba(59,130,246,.08), rgba(139,92,246,.08));">
+                <h2 style="margin-bottom: 10px;">Want something like this, <span class="grad-text">built for your
+                        business?</span></h2>
+                <p style="color: var(--text-dim); max-width: 520px; margin: 0 auto 26px;">I'm open to opportunities and
+                    freelance work. Let's talk about what you need.</p>
+                <a href="contact.html" class="btn btn-primary" data-magnetic>
+                    <span class="btn-label">Get in touch
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                    </span>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a class="brand" href="index.html">
+                        <span class="brand-mark">AR</span>
+                        <span>Abdullah Riaz<small>PHP &amp; Laravel Developer</small></span>
+                    </a>
+                    <p>Building dynamic web applications, e-commerce platforms and business systems with PHP, Laravel and
+                        MySQL — clean code, professional results.</p>
+                    <div class="footer-social">
+                        <a href="https://www.linkedin.com/in/abdullah-riaz-368643457" target="_blank" rel="noopener"
+                            aria-label="LinkedIn profile">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path
+                                d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                                <rect x="2" y="9" width="4" height="12" /><circle cx="4" cy="4" r="2" /></svg>
+                        </a>
+                        <a href="mailto:abdullahriaaz421@gmail.com" aria-label="Email Abdullah Riaz">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path
+                                d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zm0 3.4L12 13l8-5.6"
+                                fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                                stroke-linejoin="round" /></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Get in Touch</h4>
+                    <ul>
+                        <li><a href="mailto:abdullahriaaz421@gmail.com">abdullahriaaz421@gmail.com</a></li>
+                        <li><a href="https://www.linkedin.com/in/abdullah-riaz-368643457" target="_blank"
+                                rel="noopener">LinkedIn</a></li>
+                        <li><a href="document/CV.pdf">Download Resume</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© 2026 Abdullah Riaz. All rights reserved.</span>
+                <span class="made">designed &amp; built by Abdullah Riaz</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to top -->
+    <button class="to-top" type="button" aria-label="Back to top">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7" /></svg>
+    </button>
+
+    <script src="js/portfolio.js"></script>
 </body>
 
 </html>
